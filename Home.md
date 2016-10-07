@@ -1,1 +1,4 @@
-Welcome to the glic wiki!
+Welcome to the GLIC wiki!
+
+* Meeting
+* GlycoHackathon
