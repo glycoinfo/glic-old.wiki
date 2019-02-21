@@ -36,5 +36,5 @@
 * Glycosylation Pathway Viewer(赤瀬）
   * SVGファイルの解析
   * 入力されたRNAseqデータを元に、SVGファイルを書き換えるpythonスクリプトを作成
-  * API化中
+  * ひとまずローカルでAPI化中
  
