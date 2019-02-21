@@ -16,3 +16,6 @@ TEST
 * Pathway repository(李）
   * User interface design
   * Design of processing step  of input data
+
+* Glycosmos Pathway
+  * viewerに表示させるUniprotIDとProteinNameの情報を取得するSparqlistを作成。viewerにUniprotID、ProteinName、glycoproteinsページへのリンクを追加。（小野）
