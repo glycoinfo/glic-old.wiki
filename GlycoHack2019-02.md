@@ -22,7 +22,7 @@
 * Glycosmos Pathway
   * viewerに表示させるUniprotIDとProteinNameの情報を取得するSparqlistを作成。viewerにUniprotID、ProteinName、glycoproteinsページへのリンクを追加。（小野）
 
-* [GlycoPOST](https://glycopost.glycosmos.org/)
+* [GlycoPOST](https://glycopost.glycosmos.org/)（渡辺）
   * License、コンタクトフォームなどの整備
   * インターフェース改良
   * など（週末がサーバメンテナンスなので、来週更新します）
