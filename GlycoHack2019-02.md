@@ -12,3 +12,7 @@ TEST
 * WURCSFramework
   * 不具合の修正（三浦）
     * 綺麗に入れ替わる問題 https://gitlab.com/glycosmos/miura-problems/issues/17 かすかな光が（笑）
+
+* Pathway repository(李）
+  * User interface design
+  * Design of processing step  of input data
