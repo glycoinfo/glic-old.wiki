@@ -2,6 +2,9 @@
 
 * GlyTouCan
   * GTCC登録（青木）
+  * Sparqlet開発 （新町）
+    * 登録日を取得するsparqlet
+    * detectformatを取得するsparqlet
   * Webcomponent開発（新町）
 
 
