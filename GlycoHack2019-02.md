@@ -37,7 +37,7 @@
     * サーバメンテナンス情報の共有など
 
 * Glycosylation Pathway Viewer(赤瀬）
-  * SVGファイルの解析
+  * 糖鎖の合成経路のSVGファイルの解析
   * 入力されたRNAseqデータを元に、SVGファイルを書き換えるpythonスクリプトを作成
   * ひとまずローカルでAPI化中
  
