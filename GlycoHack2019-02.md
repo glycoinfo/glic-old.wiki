@@ -11,7 +11,7 @@
   * Webcomponent開発（新町）
 
 
-* WURCSvalidator
+* WURCSValidator
   * WURCSFrameworkのクラス作成（三浦） https://gitlab.com/glycosmos/miura-problems/issues/14
   * ブランチをmasterにマージ
   * document https://docs.google.com/document/d/1MLAa2IumueyoW2_aGWE7YSgsZpp28K3kR9daGZ10DJY/edit#heading=h.nevhu366juqg
