@@ -2,6 +2,9 @@
 
 * GlyTouCan
   * GTCC登録（青木）
+    * gtcから登録してAPI_HOSTNAME=https://test.api.gtc.glycosmos.org
+    * http://mylist.glycosmos.org/demo/ mylistコンポーネントに表示させる。
+    * コンポーネントをGlyTouCanのプロフィールページから表示できるようにし、バッチで拡張したデータ（フォーマット認識とValidator）組込中。
   * Sparqlet開発 （新町）
     * 登録日を取得するsparqlet
     * detectformatを取得するsparqlet
