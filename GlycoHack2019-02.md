@@ -13,6 +13,7 @@
   * 不具合の修正（三浦）
     * 綺麗に入れ替わる問題 https://gitlab.com/glycosmos/miura-problems/issues/17 かすかな光が（笑）
     * https://gitlab.com/glycosmos/miura-problems/issues/17#note_143456878
+    * 全WURCSに対するテストを実行
 
 * Pathway repository(李）
   * User interface design
